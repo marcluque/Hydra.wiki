@@ -1,13 +1,13 @@
 Welcome to the Hydra wiki!
 
 This wiki is supposed to be a guideline when including Hydra into your project.
-In case you would like to just take a look at the [client](https://github.com/DataSecs/Hydra/tree/master/client/src/test/java/client) or [server](https://github.com/DataSecs/Hydra/tree/master/server/src/test/java/server) examples please feel free to do so.
+In case you would like to just take a look at the [client](https://github.com/DataSecs/Hydra/tree/master/client/src/test/java/client) or [server](https://github.com/DataSecs/Hydra/tree/master/server/src/test/java/server) examples, please feel free to do so.
 
 ***
 
 # Points discussed in this wiki:
 * [Step by step instructions]()
-  * [Client Setup]()
+  * [Client setup]()
   * [Server setup]()
   * [Creation of packets]()
   * [The packet system]()
