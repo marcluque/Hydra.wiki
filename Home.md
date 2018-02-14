@@ -6,7 +6,7 @@ In case you would like to just take a look at the [client](https://github.com/Da
 ***
 
 # Points discussed in this wiki:
-* [Step by step instructions]()
+* Step by step instructions
   * [Client setup]()
   * [Server setup]()
   * [Creation of packets]()
