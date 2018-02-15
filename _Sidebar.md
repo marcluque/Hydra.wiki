@@ -1,7 +1,7 @@
 # Table of contents
-* [Step by step instructions]()
-  * [Client Setup]()
+* [Home](https://github.com/DataSecs/Hydra/wiki/home)
   * [Server setup]()
+  * [Client Setup]()
   * [Creation of packets]()
   * [The packet system]()
   * [The packet listener]()
