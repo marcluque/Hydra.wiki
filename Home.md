@@ -9,8 +9,9 @@ In case you would like to just take a look at the [client](https://github.com/Da
 * Step by step instructions:
   * [Server setup](https://github.com/DataSecs/Hydra/wiki/Server-setup)
   * [Client setup](https://github.com/DataSecs/Hydra/wiki/Client-setup)
-  * [Creation of packets]()
-  * [The packet listener]()
+  * [Sessions](https://github.com/DataSecs/Hydra/wiki/Sessions)
+  * [Creation of packets](https://github.com/DataSecs/Hydra/wiki/Creation-of-packets)
+  * [The packet listener](https://github.com/DataSecs/Hydra/wiki/The-packet-listener)
   * [The protocol](https://github.com/DataSecs/Hydra/wiki/The-protocol)
 * Example usage of Hydra: [Building a simple chat application]()
 * Advanced example usage of Hydra: [Building a small key-value store]()
