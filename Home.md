@@ -10,7 +10,6 @@ In case you would like to just take a look at the [client](https://github.com/Da
   * [Server setup](https://github.com/DataSecs/Hydra/wiki/Server-setup)
   * [Client setup](https://github.com/DataSecs/Hydra/wiki/Client-setup)
   * [Creation of packets]()
-  * [The packet system]()
   * [The packet listener]()
   * [The protocol](https://github.com/DataSecs/Hydra/wiki/The-protocol)
 * Example usage of Hydra: [Building a simple chat application]()
