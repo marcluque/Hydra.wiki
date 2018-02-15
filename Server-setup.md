@@ -23,7 +23,6 @@ Step three is going to be the session listener. The session listener can be adde
                  @Override
                  public void onConnected(Session session) {
                      System.out.println("Client connected!");
-                     session.send(new SamplePacket("Welcome client!");
                  }
 
                  @Override
@@ -33,7 +32,7 @@ Step three is going to be the session listener. The session listener can be adde
              })
 ```
 The session listener interface includes two methods. They get triggered by connect/disconnect events. 
-The parameter of the interface method provides the session which was created for the connection. It allows you to e.g. send packets, like in this example. For more information about sending packets take a look at the [Client setup](https://github.com/DataSecs/Hydra/wiki/Client-setup).
+The parameter of the interface method provides the session which was created for the connection. It allows you to e.g. send packets. We are going to dig deeper into [Sessions](https://github.com/DataSecs/Hydra/wiki/Sessions) later.
 
 
 With these three steps you should be good to go. You might want to check out the other methods the [HydraServer](https://github.com/DataSecs/Hydra/blob/master/server/src/main/java/de/datasec/hydra/server/HydraServer.java) class has to offer.
