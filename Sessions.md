@@ -8,8 +8,10 @@ Usually you don't have to create a session instance by yourself. This is how you
 ```java
 // Assuming the instance 'client' is provided
 Session clientSession = client.getSession();
-// Assuming the instance 'server' is provided and that a client is connected to the server, so the set that
-// 'getSessions()' returns is not empty
+/* Assuming the instance 'server' is provided 
+ * and that a client is connected to the server, 
+ * so the set 'getSessions()' returns is not empty
+ */
 Session serverSession = server.getSessions().get(0);
 ```
 Another possibility to obtain the session is to use a [SessionListener](https://github.com/DataSecs/Hydra/blob/master/shared/src/main/java/de/datasecs/hydra/shared/handler/listener/HydraSessionListener.java). Check out [step three](https://github.com/DataSecs/Hydra/wiki/Server-setup#user-content-step-three) of the server setup to read how the session listener works.
