@@ -1,7 +1,7 @@
 Sessions can generally be seen as connections between server and clients. They use as reference for the connection and provide functionality.
 
 # Step One:
-Let's first take a look at the functionality the [Session](https://github.com/DataSecs/Hydra/blob/master/shared/src/main/java/de/datasecs/hydra/shared/handler/Session.java) class provides. The most important method of the class is the 'send()' method. This method lets you send a packet via the session to the connected opponent of the session. A session can just be active when there is an established connection between the two communicating opponents. To check this, the method 'isActive()' shall be used. Please read the documentation of the [Session](https://github.com/DataSecs/Hydra/blob/master/shared/src/main/java/de/datasecs/hydra/shared/handler/Session.java) class for more information about the other methods the class provides.
+Let's first take a look at the functionality the [Session](https://github.com/DataSecs/Hydra/blob/master/shared/src/main/java/de/datasecs/hydra/shared/handler/Session.java) class provides. The most important method of the class is the _send()_ method. This method lets you send a packet via the session to the connected opponent of the session. A session can just be active when there is an established connection between the two communicating opponents. To check this, the method _isActive()_ shall be used. Please read the documentation of the [Session](https://github.com/DataSecs/Hydra/blob/master/shared/src/main/java/de/datasecs/hydra/shared/handler/Session.java) class for more information about the other methods the class provides.
 
 # Step Two:
 Usually you don't have to create a session instance by yourself. This is how you receive sessions:
