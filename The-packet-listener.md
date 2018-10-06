@@ -14,4 +14,4 @@ public void sampleListenerMethod(ExamplePacket examplePacket, Session session) {
 ```
 In order to understand what the purpose of the annotation is we are going to look at the above example.
 The method here can be called however you want, the only important thing are the parameters. These have to be in this exact order (packet class first, followed by the session class). ExamplePacket is a class that extends the Packet class and is used to determine which method is supposed to be called after rebuilding the packet. The session parameter provides the session the packet was sent with. This for example comes handy in case you would like to send a specific answer to the opponent who send that specific packet.
-The last thing to remember is to use the wrapper class for the listener. This wrapper class allows you to register the listener to the protocol of Hydra, thus it is essential.
+The last thing to remember is to use the wrapper class for the listener. This wrapper class allows you to register the listener to the [protocol of Hydra](https://github.com/DataSecs/Hydra/wiki/The-protocol), thus it is essential.
